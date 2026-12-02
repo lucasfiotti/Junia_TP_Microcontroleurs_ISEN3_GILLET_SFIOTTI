@@ -1,3 +1,4 @@
+; La LED0 LD0 est connectée au port n°11
 PROCESSOR 18F25K40
 #include <xc.inc>
 
