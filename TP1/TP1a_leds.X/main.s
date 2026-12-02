@@ -25,6 +25,8 @@ org 0x100
 
 init:
     ; Initialisation    
+    bcf TRISC, 0
+    bsf LATC, 0
     goto loop
 
 loop:
