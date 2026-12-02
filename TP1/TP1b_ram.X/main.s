@@ -1,4 +1,5 @@
-PROCESSOR 18F25K40
+; Les LEDs 0,1,2,3,4,5,6 et 7 sont respectivement connectées aux ports RC0, RC1, RC2, RC3, RC4, RC5, RC6 et RC7 
+    PROCESSOR 18F25K40
 #include <xc.inc>
 
 config FEXTOSC = OFF           ; Pas de source d'horloge externe
